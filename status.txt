@@ -1,0 +1,75 @@
+Satellite 1 : DESTROYED
+Satellite 2 : INACTIVE : Battery issue
+Satellite 3 : INACTIVE : Battery issue
+Satellite 4 : DESTROYED
+Satellite 5 : ACTIVE
+Satellite 6 : INACTIVE : Battery issue
+Satellite 7 : INACTIVE : Battery issue
+Satellite 8 : DESTROYED
+Satellite 9 : ACTIVE
+Satellite 10 : ACTIVE
+Satellite 11 : ACTIVE
+Satellite 12 : INACTIVE : Poor trajectory
+Satellite 13 : INACTIVE : Battery issue
+Satellite 14 : ACTIVE
+Satellite 15 : INACTIVE : Battery issue
+Satellite 16 : INACTIVE : Poor trajectory
+Satellite 17 : ACTIVE
+Satellite 18 : ACTIVE
+Satellite 19 : ACTIVE
+Satellite 20 : ACTIVE
+Satellite 21 : INACTIVE : Loss of signal
+Satellite 22 : INACTIVE : Loss of signal
+Satellite 23 : ACTIVE
+Satellite 24 : DESTROYED
+Satellite 25 : ACTIVE
+Satellite 26 : ACTIVE
+Satellite 27 : INACTIVE : Battery issue
+Satellite 28 : DESTROYED
+Satellite 29 : INACTIVE : Loss of signal
+Satellite 30 : DESTROYED
+Satellite 31 : DESTROYED
+Satellite 32 : ACTIVE
+Satellite 33 : DESTROYED
+Satellite 34 : DESTROYED
+Satellite 35 : ACTIVE
+Satellite 36 : INACTIVE : Battery issue
+Satellite 37 : DESTROYED
+Satellite 38 : INACTIVE : Loss of signal
+Satellite 39 : INACTIVE : Battery issue
+Satellite 40 : ACTIVE
+Satellite 41 : ACTIVE
+Satellite 42 : ACTIVE
+Satellite 43 : ACTIVE
+Satellite 44 : ACTIVE
+Satellite 45 : ACTIVE
+Probe 1 : ACTIVE
+Probe 2 : ACTIVE
+Probe 3 : ACTIVE
+Probe 4 : ACTIVE
+Probe 5 : ACTIVE
+Probe 6 : ACTIVE
+Probe 7 : DESTROYED
+Probe 8 : DESTROYED
+Probe 9 : LOST
+Probe 10 : ACTIVE
+Probe 11 : ACTIVE
+Probe 12 : ACTIVE
+Probe 13 : ACTIVE
+Probe 14 : ACTIVE
+Probe 15 : ACTIVE
+Probe 16 : ACTIVE
+Probe 17 : ACTIVE
+Probe 18 : ACTIVE
+Probe 19 : ACTIVE
+Probe 20 : ACTIVE
+Probe 21 : ACTIVE
+Probe 22 : DESTROYED
+Probe 23 : ACTIVE
+Probe 24 : DESTROYED
+Probe 25 : ACTIVE
+Probe 26 : ACTIVE
+Probe 27 : ACTIVE
+Probe 28 : ACTIVE
+Probe 29 : DESTROYED
+Probe 30 : ACTIVE
